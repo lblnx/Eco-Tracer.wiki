@@ -1,4 +1,4 @@
-# 🍃 Bienvenidos a la Wiki de EcoTracker
+# 🍃 Bienvenidos a EcoTracker
 
 **EcoTracker** es una plataforma web ágil y *serverless* diseñada para el registro y monitoreo de especies bioindicadoras. 
 
